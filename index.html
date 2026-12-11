@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MUSCLE LEGEND v0.9.8のプライバシーポリシー。端末内データ、オンラインランキング、広告、アカウント削除について説明します。">
+  <title>プライバシーポリシー | MUSCLE LEGEND</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f2faf6;
+      color: #16372f;
+      font-family: system-ui, sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      box-sizing: border-box;
+      width: min(calc(100% - 2rem), 46rem);
+      margin: 2rem auto;
+      padding: clamp(1rem, 4vw, 2rem);
+      border: 1px solid #bedacf;
+      border-radius: 0.75rem;
+      background: #fff;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.45rem, 5vw, 2rem);
+      line-height: 1.35;
+    }
+    h2 {
+      margin: 1.6rem 0 0.5rem;
+      font-size: 1.2rem;
+      line-height: 1.5;
+    }
+    p, ul {
+      margin: 0.5rem 0 1rem;
+    }
+    a {
+      color: #085b48;
+      overflow-wrap: anywhere;
+    }
+    .version {
+      color: #426157;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>MUSCLE LEGEND<br>プライバシーポリシー</h1>
+      <p class="version">対象バージョン v0.9.8</p>
+    </header>
+
+    <section>
+      <h2>端末内に保存する情報</h2>
+      <p>ゲーム内キャラクター、ニックネーム、育成の進捗、トレーニング記録、ジム・大会成績、所持品、設定、広告報酬の受取状態を、ゲームの再開や設定の復元のために端末内に保存します。疲労やケガはゲーム内キャラクターの状態です。</p>
+      <p>育成データは、アプリ内の初期化で削除できます。初期化後も一部の設定や報酬管理情報は保持されます。端末内のアプリデータ全体を消去するには、Androidの設定からアプリのストレージを消去してください。ご自身でコピーしたバックアップは別途削除してください。</p>
+    </section>
+
+    <section>
+      <h2>オンラインランキング</h2>
+      <p>参加を選んだ場合、Google Firebase Authenticationで匿名ユーザーIDを発行します。ランキングの集計・表示のため、ニックネーム、キャラクター種別、レベル、トレーニング回数、部位別・総合筋力、ジム成績、大会優勝数、週間成績、更新日時をCloud Firestoreに送信します。匿名ユーザーIDはランキング文書の識別に使います。</p>
+      <p>同じランキングの参加者は、ランキング文書のプロフィールと成績を閲覧できます。週間報酬の記録は、対象のアカウントと運営者が確認できます。ニックネームには、本名や連絡先を入力しないでください。</p>
+      <p>ランキングへの参加を停止すると、それ以降の同期が停止します。すでに保存された記録の削除は、下記の方法で申請してください。</p>
+      <p><a href="https://firebase.google.com/support/privacy">Firebaseのプライバシー情報</a></p>
+    </section>
+
+    <section>
+      <h2>広告</h2>
+      <p>リワード広告にはGoogle AdMobを使用します。v0.9.8は公式テスト広告を使用しています。Google Mobile Ads SDKはアプリの起動時に初期化され、利用者が広告視聴を選ぶと広告を要求します。</p>
+      <p>SDKは、IPアドレス、端末やアカウントの識別子、アプリや広告の操作情報、診断情報を処理する場合があります。アプリはニックネームやランキング成績を広告リクエストに渡していません。広告サービス側で保有する情報の取り扱いはGoogleのポリシーに従います。</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a></li>
+        <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDKのデータ開示</a></li>
+        <li><a href="https://policies.google.com/technologies/retention?hl=ja">Googleのデータ保持</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>アカウントとデータの削除</h2>
+      <p>アプリの設定にある「アカウント・データの削除」から、Firebase匿名アカウント、通常・週間ランキング、週間報酬記録の削除を申請できます。認証済みの匿名アカウントで本人確認を行います。申請時に、端末内の育成データを維持するか削除するかを選べます。</p>
+      <p>アンインストール済みなど、アプリを開けない場合は、外部の削除申請ページから手続きできます。本人確認には、プレイヤーIDと、あらかじめアプリで発行した削除専用確認コードを使います。Firestoreにはコードの照合に使うハッシュを保存します。外部窓口へ申請した場合は、回答に必要な連絡先を運営者が受け取ります。プレイヤーIDだけでは本人確認はできません。</p>
+      <p><a href="delete.html">アカウント・データの削除申請ページ</a></p>
+    </section>
+
+    <section>
+      <h2>保存期間</h2>
+      <p>通常のランキング記録にはアプリ側で設定した固定の保存期限はありません。削除申請は、本人確認後30日以内の処理を目標とします。</p>
+      <p>対応済みの申請記録は、削除完了後90日間保存します。同期間、旧アカウントからの自動再登録を防ぐため、匿名ユーザーIDと完了情報を保存します。期間経過後、削除が完了していることを確認したうえで、これらの記録を消去します。</p>
+    </section>
+
+    <section>
+      <h2>お問い合わせ</h2>
+      <p>アカウントやデータの削除については、<a href="delete.html">削除申請ページ</a>をご覧ください。</p>
+　　　<p>開発者：YOSHIKI-STUDIO</p>
+      p06pad@gmail.com
+    </section>
+  </main>
+</body>
+</html>
